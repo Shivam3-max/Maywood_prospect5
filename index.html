@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Maywood Custom Homes and Remodeling, Kaysville, Utah</title>
+<meta name="description" content="Custom homes and remodeling in Kaysville, Utah. See what your family will need from your house in the next ten years.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f3f2ec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 31V3h20v28h-5V8H11v23z' fill='%2327476e'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/LondrinaSolid-Black.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<a class="skip" href="#measure">Skip the story</a>
+<header><a href="#top" class="name">Maywood</a><a class="call" href="tel:+18015464666">801 546 4666</a></header>
+<main id="top">
+  <section id="story" aria-label="A door frame, eighteen years, and one wall less">
+    <div class="stage"><canvas id="cStory" aria-hidden="true"></canvas>
+      <div class="door" id="doorText">
+        <h1 class="beat on" data-b="0"><span>The house</span> <span>didn’t</span> <span>grow.</span> <span class="hot">They</span> <span class="hot">did.</span></h1>
+        <div class="beat age" data-b="1"><b id="ageNo">2</b><p id="ageLine"></p></div>
+        <p class="beat full" data-b="2"><span>Full.</span></p>
+      </div>
+      <div class="after" id="after"><h2><span>We took out the wall.</span> <em>We kept the door.</em></h2><p>Custom homes and remodeling in Kaysville, Utah.</p><a class="btn" href="#measure">Measure your family</a></div>
+    </div>
+  </section>
+
+  <section id="measure">
+    <div class="head"><h2 class="paint" data-lines="Who gets|measured|at your house?" data-col="#27476e,#3f8f8c">Who gets measured at your house?</h2></div>
+    <div class="tool">
+      <div class="left"><canvas id="cMark" aria-hidden="true"></canvas><p class="tiny">Average heights from the CDC growth charts. Yours may argue.</p></div>
+      <div class="right">
+        <div class="people" id="people"></div>
+        <button class="add" id="add" type="button">Add someone</button>
+        <label class="year" for="year"><span>The year is</span><output id="yearNo">2026</output></label>
+        <input id="year" type="range" min="0" max="10" step="1" value="0" aria-describedby="say">
+        <p class="say" id="say" aria-live="polite"></p>
+        <ol class="plan" id="plan"></ol>
+        <p class="tiny">Nothing you type here leaves this page.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="hands">
+    <div class="head"><h2 class="paint" data-lines="Our framers|don’t hang|drywall." data-col="#b98650,#cf4b3f">Our framers don’t hang drywall.</h2><p class="lead">Our drywallers don’t paint. Every job gets the person who does only that.</p></div>
+    <div class="bench"><ol class="trades" id="trades"></ol><div class="pic"><canvas id="cKit" role="img" aria-label="One kitchen, built by one trade after another"></canvas><p class="hint" id="rub">Rub the wall to see what’s inside it</p></div></div>
+  </section>
+
+  <section id="work">
+    <div class="jobs" id="jobs"></div>
+    <div class="cut"><canvas id="cCut" role="img" aria-label="A house cut open, showing a stone room, kitchen, bathroom, bedroom, basement, addition and deck"></canvas></div>
+  </section>
+
+  <section id="call">
+    <canvas id="cEnd" aria-hidden="true"></canvas>
+    <div class="turn"><h2 class="paint" data-lines="Your turn." data-col="#cf4b3f,#e07b39">Your turn.</h2>
+      <p class="lead">Kent Fisher works one on one with each family. Say who lives there and what’s too small.</p>
+      <a class="btn big" href="tel:+18015464666">Call 801 546 4666</a><button class="btn line" id="copy" type="button">Copy my list for the call</button><p class="tiny" id="copied" aria-live="polite"></p><textarea id="list" aria-label="Your list" rows="9" readonly hidden></textarea>
+    </div>
+  </section>
+</main>
+<footer><p>Maywood Custom Homes and Remodeling, Kaysville, Utah</p><p>Concept by RelyTask. This is not the company’s official website. Every fact needs Maywood’s approval first.</p></footer>
+<script type="module" src="/src/main.js"></script>
+</body></html>

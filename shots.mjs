@@ -1,0 +1,6 @@
+// node shots.mjs out.jpg 1440x900 0 .3 .6 #measure ...   numbers are places in the story
+import p from 'puppeteer-core'; const [,, out, size, ...S] = process.argv, [w, h] = size.split('x').map(Number), W = (ms) => new Promise((r) => setTimeout(r, ms));
+const b = await p.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--use-angle=metal', '--ignore-gpu-blocklist', '--hide-scrollbars'] }), g = await b.newPage(); g.on('pageerror', (e) => console.log('ERR', e.message)); g.on('console', (m) => m.type() === 'error' && console.log(m.text()));
+await g.setViewport({ width: w, height: h, isMobile: w < 700, hasTouch: w < 700 }); await g.goto(process.env.URL || 'http://localhost:3950/'); await g.addStyleTag({ content: 'html{scroll-behavior:auto!important}' }); await W(1200); let i = 0;
+for (const s of S) { const [a, ms] = s.split('@'); await g.evaluate((a) => { if (a[0] === '#') { const e = document.querySelector(a); scrollTo(0, e.getBoundingClientRect().top + scrollY - 70); } else { const e = document.querySelector('#story'); scrollTo(0, (e.offsetHeight - innerHeight) * +a); } }, a); await W(+ms || 700); await g.screenshot({ path: `${out}${i++}.jpg`, type: 'jpeg', quality: 85 }); }
+b.process().kill('SIGKILL'); process.exit(0);
